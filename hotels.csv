@@ -1,0 +1,4 @@
+id,name,city,price,available,image
+1,Taj Hotel,Mumbai,5000,yes,images/hotel1.jpg
+2,Grand Palace,Delhi,4500,yes,images/hotel2.jpg
+3,Sea View Resort,Goa,6000,yes,images/hotel3.jpg
